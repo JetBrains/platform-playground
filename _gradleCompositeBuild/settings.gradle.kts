@@ -3,3 +3,4 @@ rootProject.name = "IntelliJ Platform SDK Playground"
 
 includeBuild("../password_safe_api_keys")
 includeBuild("../persistence_properties_component")
+includeBuild("../persistence_serializable_component")

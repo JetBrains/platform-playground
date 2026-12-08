@@ -1,0 +1,37 @@
+<idea-plugin>
+    <id>org.intellij.sdk.persistence</id>
+    <name>SDK: Persistence with SerializablePersistentStateComponent Sample</name>
+    <vendor url="https://plugins.jetbrains.com">IntelliJ Platform SDK</vendor>
+
+    <description><![CDATA[
+        <p>
+        Demonstrates how to persist structured application-level data represented by Kotlin data classes
+        across IDE restarts with <code>SerializablePersistentStateComponent</code>.
+        These preferences support roaming across IDE installations.
+        </p>
+        <p>
+        Provides a <b>Settings | Tools | Coffee</b> page built with Kotlin UI DSL 2 and a
+        <b>Tools | Show Coffee Preference</b> action to display the saved preferences when a project is open.
+        </p>
+        ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <applicationService serviceImplementation="org.intellij.sdk.persistence.CoffeePreferenceSettings" />
+        <applicationConfigurable
+                id="org.intellij.sdk.persistence.CoffeePreferenceConfigurable"
+                displayName="Coffee"
+                parentId="tools"
+                instance="org.intellij.sdk.persistence.CoffeePreferenceConfigurable" />
+    </extensions>
+
+    <actions>
+        <action id="org.intellij.sdk.persistence.ShowCoffeePreferenceAction"
+                class="org.intellij.sdk.persistence.ShowCoffeePreferenceAction"
+                text="Show Coffee Preference"
+                description="Shows the persisted coffee preference">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
