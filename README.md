@@ -33,6 +33,7 @@ In the following table, you may find all available samples provided in the separ
 |---------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
 | [Persisting API Keys](./password_safe_api_keys)                                 | Persisting API key in the `PasswordSafe` along with a Settings pane UI.                                             |
 | [Persisting State with PropertiesComponent](./persistence_properties_component) | Persisting simple scalar values across IDE restarts using `PropertiesComponent`.   |
+| [Persisting State with SerializablePersistentStateComponent](./persistence_serializable_component) | Persisting structured data across IDE restarts using `SerializablePersistentStateComponent`. |
 
 [gh:workflow-code-samples]: https://github.com/JetBrains/intellij-sdk-docs/actions/workflows/code-samples.yml
 [gh:template]: https://github.com/JetBrains/intellij-platform-plugin-template
