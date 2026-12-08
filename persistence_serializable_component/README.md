@@ -29,7 +29,7 @@ Its immutable `State` data class stores the selected drink, whether it is decaf,
 
 The service uses `updateState` to apply changes atomically and the data class's `copy` function to create a new immutable state.
 
-Lists are handled as well. 
+Lists are handled as well.
 When an extra is added or removed, the service uses `+` or `-` to create a new list and passes it to `copy`, leaving the previous state's list unchanged.
 
 The `@State` annotation declares `coffee.xml` as the storage file.
